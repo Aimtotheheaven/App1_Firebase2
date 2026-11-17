@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvusuperfil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido Usuario :"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <TextView android:id="@+id/tvnomper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" />
+    <TextView android:id="@+id/tvemaper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" />
+    <TextView android:id="@+id/tvtipper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" />
+    <TextView android:id="@+id/tvconper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnvolper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volver"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>
