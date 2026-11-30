@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "531771181735",
+    "project_id": "appfirebase-bfdf7",
+    "storage_bucket": "appfirebase-bfdf7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531771181735:android:2a3dd4405e5ecd9d3a2982",
+        "android_client_info": {
+          "package_name": "cl.inacap.app1_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPOVO9CNdXgQGa3aETiKkkgAs1umnmZ7U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
